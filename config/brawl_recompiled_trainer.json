@@ -1,0 +1,7 @@
+{
+  "package": "brawl-recompiled-trainer-mod",
+  "target": "Brawl Recompiled",
+  "version": "v3.5.1",
+  "arch": "x86_64",
+  "salt": "3520c6"
+}
