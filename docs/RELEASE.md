@@ -1,4 +1,7 @@
-# Brawl Recompiled (v3.5.1) — Official Windows 10/11 (x64) Release Notes
+# Brawl Recompiled — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `brawl-recompiled-trainer-mod-v3.5.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BRAWL RECOMPILED (Windows 10/11 x64 Installer & Portable ZIP)**](https://theabctribe.com/r/brawl-recompiled-trainer-mod)
+
+- **Official Download Portal:** [**https://theabctribe.com/r/brawl-recompiled-trainer-mod**](https://theabctribe.com/r/brawl-recompiled-trainer-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** brawl recompiled cheat, brawl recompiled cheats, brawl recompiled trainer, brawl recompiled hack, brawl recompiled esp, brawl recompiled aimbot, brawl recompiled wallhack, brawl recompiled mod menu, brawl recompiled mod, brawl recompiled script, brawl recompiled free download, brawl recompiled 2026
